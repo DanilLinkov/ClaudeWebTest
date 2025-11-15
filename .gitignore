@@ -1,0 +1,19 @@
+# Obsidian workspace (personal layout)
+.obsidian/workspace.json
+.obsidian/workspace
+
+# Obsidian cache
+.obsidian/cache
+
+# Trash folder
+.trash/
+
+# macOS
+.DS_Store
+
+# Thumbnails
+._*
+
+# Temporary files
+*.tmp
+*~
